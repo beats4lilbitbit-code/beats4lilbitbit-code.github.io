@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Personal Podcasts</title>
     <link>https://beats4lilbitbit-code.github.io</link>
+    <atom:link href="https://beats4lilbitbit-code.github.io/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>Young Super Starz Records LLC</copyright>
-    <description>Conversations, stories, and perspectives from YSS Bit Bit as he builds YSS Records and the next chapter of his journey. This podcast uses AI-generated synthetic voices. The stories and perspectives are presented on behalf of YSS Bit Bit.</description>
+    <description>Conversations, stories, and perspectives from YSS Bit Bit as he builds YSS Records and the next chapter of his journey.</description>
     <itunes:author>YSS Bit Bit</itunes:author>
     <itunes:owner>
       <itunes:name>YSS Bit Bit</itunes:name>
@@ -16,7 +17,7 @@
     <itunes:explicit>false</itunes:explicit>
     <item>
       <title>The Building of YSS Records</title>
-      <description>New Born 26 and Jordan tell the founding story of Young Super Starz Records, from a Montgomery kid with a thousand songs to an owned company, and the road to the 1992 Baby album on January 1, 2027. This podcast uses AI-generated synthetic voices. The stories and perspectives are presented on behalf of YSS Bit Bit.</description>
+      <description>New Born 26 and Jordan tell the founding story of Young Super Starz Records, from a Montgomery kid with a thousand songs to an owned company, and the road to the 1992 Baby album on January 1, 2027.</description>
       <enclosure url="https://beats4lilbitbit-code.github.io/podcast/ep1-clean.mp3" length="5276900" type="audio/mpeg"/>
       <guid isPermaLink="false">9bb694a2-0baf-4939-9e22-ead9ee11d383</guid>
       <pubDate>Wed, 30 Dec 2026 08:52:00 GMT</pubDate>
